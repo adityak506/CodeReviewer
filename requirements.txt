@@ -1,0 +1,30 @@
+# Mission 6 - ReAct Agents and MCP
+# pip install -r requirements.txt
+
+# LangChain + agents
+langchain>=1.2.14,<2.0.0
+langchain-core>=1.2.0,<2.0.0
+
+# DeepSeek is OpenAI-compatible, so LangChain's OpenAI integration is used
+langchain-openai>=1.1.12,<2.0.0
+langgraph>=1.1.6,<2.0.0
+
+# MCP SDK (server + client)
+mcp>=1.27.0,<2.0.0
+
+# LangChain MCP bridge (agent uses MCP tools)
+langchain-mcp-adapters>=0.2.2,<1.0.0
+
+# Utilities
+python-dotenv>=1.2.2,<2.0.0
+requests>=2.33.1,<3.0.0
+
+# FastAPI, Uvicorn, and SQLAlchemy for the SQLite CRUD API
+fastapi>=0.110.0
+uvicorn>=0.28.0
+sqlalchemy>=2.0.28
+
+# Streamlit UI
+streamlit>=1.35.0
+
+
